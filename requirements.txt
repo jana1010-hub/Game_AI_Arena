@@ -1,0 +1,4 @@
+# Game AI Arena
+# Python standard library is used.
+# Tkinter is required for the graphical interface.
+# No additional third-party packages are currently required.
